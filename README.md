@@ -1,7 +1,6 @@
 # sql-migration-lint
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-sql-migration-lint)](https://pypi.org/project/trysac-sql-migration-lint/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-sql-migration-lint)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u076-sql-migration-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u076-sql-migration-lint/actions/workflows/ci.yml)
 
 Lint PostgreSQL migration files for operations that lock or rewrite tables or lose data, with line numbers, rule ids and suppressions
@@ -12,10 +11,12 @@ Schema migrations that look harmless in review can take an ACCESS EXCLUSIVE lock
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-sql-migration-lint
+pip install "git+https://github.com/Trysac/u076-sql-migration-lint"
 # or
-uv add trysac-sql-migration-lint
+uv add "git+https://github.com/Trysac/u076-sql-migration-lint"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
